@@ -1,0 +1,84 @@
+[0.029s] Invoking command in '/home/minh/turtlebot3_ws/build/turtlebot3_node': CMAKE_PREFIX_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs:/home/minh/turtlebot3_ws/install/turtlebot3:/home/minh/turtlebot3_ws/install/turtlebot3_simulations:/home/minh/turtlebot3_ws/install/turtlebot3_bringup:/home/minh/turtlebot3_ws/install/turtlebot3_node:/home/minh/turtlebot3_ws/install/turtlebot3_navigation2:/home/minh/turtlebot3_ws/install/turtlebot3_machine_learning:/home/minh/turtlebot3_ws/install/turtlebot3_fake_node:/home/minh/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/minh/turtlebot3_ws/install/turtlebot3_gazebo:/home/minh/turtlebot3_ws/install/turtlebot3_description:/home/minh/turtlebot3_ws/install/turtlebot3_cartographer:/home/minh/turtlebot3_ws/install/dynamixel_sdk_examples:/home/minh/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/minh/turtlebot3_ws/install/dynamixel_sdk:/home/minh/turtlebot3_ws/install/turtlebot3_teleop:/home/minh/turtlebot3_ws/install/turtlebot3_example:/home/minh/turtlebot3_ws/install/turtlebot3_dqn:/home/minh/turtlebot3_ws/install/obstacle_control:/opt/ros/humble LD_LIBRARY_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs/lib:/home/minh/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/minh/turtlebot3_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake --build /home/minh/turtlebot3_ws/build/turtlebot3_node -- -j16 -l16
+[0.122s] [  7%] [32mBuilding CXX object CMakeFiles/turtlebot3_node_lib.dir/src/devices/reset.cpp.o[0m
+[0.122s] [ 14%] [32mBuilding CXX object CMakeFiles/turtlebot3_node_lib.dir/src/dynamixel_sdk_wrapper.cpp.o[0m
+[0.122s] [ 21%] [32mBuilding CXX object CMakeFiles/turtlebot3_node_lib.dir/src/devices/sound.cpp.o[0m
+[0.124s] [ 50%] [32mBuilding CXX object CMakeFiles/turtlebot3_node_lib.dir/src/turtlebot3.cpp.o[0m
+[0.124s] [ 50%] [32mBuilding CXX object CMakeFiles/turtlebot3_node_lib.dir/src/sensors/battery_state.cpp.o[0m
+[0.124s] [ 50%] [32mBuilding CXX object CMakeFiles/turtlebot3_node_lib.dir/src/sensors/joint_state.cpp.o[0m
+[0.124s] [ 50%] [32mBuilding CXX object CMakeFiles/turtlebot3_node_lib.dir/src/sensors/sensor_state.cpp.o[0m
+[0.125s] [ 57%] [32mBuilding CXX object CMakeFiles/turtlebot3_node_lib.dir/src/sensors/imu.cpp.o[0m
+[0.127s] [ 64%] [32mBuilding CXX object CMakeFiles/turtlebot3_node_lib.dir/src/devices/motor_power.cpp.o[0m
+[0.239s] In file included from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/src/dynamixel_sdk_wrapper.cpp:17[m[K:
+[0.239s] [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/dynamixel_sdk_wrapper.hpp:21:10:[m[K [01;31m[Kfatal error: [m[Kdynamixel_sdk/dynamixel_sdk.h: No such file or directory
+[0.239s]    21 | #include [01;31m[K<dynamixel_sdk/dynamixel_sdk.h>[m[K
+[0.239s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.239s] compilation terminated.
+[0.241s] gmake[2]: *** [CMakeFiles/turtlebot3_node_lib.dir/build.make:132: CMakeFiles/turtlebot3_node_lib.dir/src/dynamixel_sdk_wrapper.cpp.o] Error 1
+[0.241s] gmake[2]: *** Waiting for unfinished jobs....
+[0.642s] In file included from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/sensors/sensors.hpp:27[m[K,
+[0.642s]                  from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/sensors/imu.hpp:26[m[K,
+[0.642s]                  from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/src/sensors/imu.cpp:17[m[K:
+[0.642s] [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/dynamixel_sdk_wrapper.hpp:21:10:[m[K [01;31m[Kfatal error: [m[Kdynamixel_sdk/dynamixel_sdk.h: No such file or directory
+[0.642s]    21 | #include [01;31m[K<dynamixel_sdk/dynamixel_sdk.h>[m[K
+[0.642s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.643s] In file included from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/devices/devices.hpp:27[m[K,
+[0.643s]                  from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/devices/motor_power.hpp:25[m[K,
+[0.643s]                  from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/src/devices/motor_power.cpp:17[m[K:
+[0.643s] [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/dynamixel_sdk_wrapper.hpp:21:10:[m[K [01;31m[Kfatal error: [m[Kdynamixel_sdk/dynamixel_sdk.h: No such file or directory
+[0.643s]    21 | #include [01;31m[K<dynamixel_sdk/dynamixel_sdk.h>[m[K
+[0.643s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.643s] In file included from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/sensors/sensors.hpp:27[m[K,
+[0.643s]                  from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/sensors/battery_state.hpp:25[m[K,
+[0.643s]                  from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/src/sensors/battery_state.cpp:17[m[K:
+[0.643s] [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/dynamixel_sdk_wrapper.hpp:21:10:[m[K [01;31m[Kfatal error: [m[Kdynamixel_sdk/dynamixel_sdk.h: No such file or directory
+[0.643s]    21 | #include [01;31m[K<dynamixel_sdk/dynamixel_sdk.h>[m[K
+[0.643s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.643s] compilation terminated.
+[0.643s] compilation terminated.
+[0.643s] compilation terminated.
+[0.644s] In file included from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/devices/devices.hpp:27[m[K,
+[0.644s]                  from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/devices/reset.hpp:25[m[K,
+[0.644s]                  from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/src/devices/reset.cpp:17[m[K:
+[0.644s] [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/dynamixel_sdk_wrapper.hpp:21:10:[m[K [01;31m[Kfatal error: [m[Kdynamixel_sdk/dynamixel_sdk.h: No such file or directory
+[0.644s]    21 | #include [01;31m[K<dynamixel_sdk/dynamixel_sdk.h>[m[K
+[0.644s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.644s] In file included from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/devices/devices.hpp:27[m[K,
+[0.644s]                  from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/devices/sound.hpp:23[m[K,
+[0.644s]                  from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/src/devices/sound.cpp:17[m[K:
+[0.644s] [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/dynamixel_sdk_wrapper.hpp:21:10:[m[K [01;31m[Kfatal error: [m[Kdynamixel_sdk/dynamixel_sdk.h: No such file or directory
+[0.644s]    21 | #include [01;31m[K<dynamixel_sdk/dynamixel_sdk.h>[m[K
+[0.644s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.644s] In file included from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/sensors/sensors.hpp:27[m[K,
+[0.644s]                  from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/sensors/sensor_state.hpp:25[m[K,
+[0.644s]                  from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/src/sensors/sensor_state.cpp:17[m[K:
+[0.644s] [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/dynamixel_sdk_wrapper.hpp:21:10:[m[K [01;31m[Kfatal error: [m[Kdynamixel_sdk/dynamixel_sdk.h: No such file or directory
+[0.645s]    21 | #include [01;31m[K<dynamixel_sdk/dynamixel_sdk.h>[m[K
+[0.645s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.645s] compilation terminated.
+[0.645s] In file included from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/sensors/sensors.hpp:27[m[K,
+[0.645s]                  from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/sensors/joint_state.hpp:25[m[K,
+[0.645s]                  from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/src/sensors/joint_state.cpp:23[m[K:
+[0.645s] [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/dynamixel_sdk_wrapper.hpp:21:10:[m[K [01;31m[Kfatal error: [m[Kdynamixel_sdk/dynamixel_sdk.h: No such file or directory
+[0.645s]    21 | #include [01;31m[K<dynamixel_sdk/dynamixel_sdk.h>[m[K
+[0.645s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.645s] compilation terminated.
+[0.645s] compilation terminated.
+[0.645s] compilation terminated.
+[0.651s] gmake[2]: *** [CMakeFiles/turtlebot3_node_lib.dir/build.make:174: CMakeFiles/turtlebot3_node_lib.dir/src/sensors/battery_state.cpp.o] Error 1
+[0.651s] gmake[2]: *** [CMakeFiles/turtlebot3_node_lib.dir/build.make:188: CMakeFiles/turtlebot3_node_lib.dir/src/sensors/imu.cpp.o] Error 1
+[0.651s] gmake[2]: *** [CMakeFiles/turtlebot3_node_lib.dir/build.make:90: CMakeFiles/turtlebot3_node_lib.dir/src/devices/sound.cpp.o] Error 1
+[0.651s] gmake[2]: *** [CMakeFiles/turtlebot3_node_lib.dir/build.make:202: CMakeFiles/turtlebot3_node_lib.dir/src/sensors/joint_state.cpp.o] Error 1
+[0.651s] gmake[2]: *** [CMakeFiles/turtlebot3_node_lib.dir/build.make:216: CMakeFiles/turtlebot3_node_lib.dir/src/sensors/sensor_state.cpp.o] Error 1
+[0.651s] gmake[2]: *** [CMakeFiles/turtlebot3_node_lib.dir/build.make:76: CMakeFiles/turtlebot3_node_lib.dir/src/devices/motor_power.cpp.o] Error 1
+[0.651s] gmake[2]: *** [CMakeFiles/turtlebot3_node_lib.dir/build.make:104: CMakeFiles/turtlebot3_node_lib.dir/src/devices/reset.cpp.o] Error 1
+[0.666s] In file included from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/devices/devices.hpp:27[m[K,
+[0.666s]                  from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/turtlebot3.hpp:40[m[K,
+[0.666s]                  from [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/src/turtlebot3.cpp:17[m[K:
+[0.666s] [01m[K/home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node/include/turtlebot3_node/dynamixel_sdk_wrapper.hpp:21:10:[m[K [01;31m[Kfatal error: [m[Kdynamixel_sdk/dynamixel_sdk.h: No such file or directory
+[0.666s]    21 | #include [01;31m[K<dynamixel_sdk/dynamixel_sdk.h>[m[K
+[0.666s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.666s] compilation terminated.
+[0.670s] gmake[2]: *** [CMakeFiles/turtlebot3_node_lib.dir/build.make:160: CMakeFiles/turtlebot3_node_lib.dir/src/turtlebot3.cpp.o] Error 1
+[0.671s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/turtlebot3_node_lib.dir/all] Error 2
+[0.671s] gmake: *** [Makefile:146: all] Error 2
+[0.674s] Invoked command in '/home/minh/turtlebot3_ws/build/turtlebot3_node' returned '2': CMAKE_PREFIX_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs:/home/minh/turtlebot3_ws/install/turtlebot3:/home/minh/turtlebot3_ws/install/turtlebot3_simulations:/home/minh/turtlebot3_ws/install/turtlebot3_bringup:/home/minh/turtlebot3_ws/install/turtlebot3_node:/home/minh/turtlebot3_ws/install/turtlebot3_navigation2:/home/minh/turtlebot3_ws/install/turtlebot3_machine_learning:/home/minh/turtlebot3_ws/install/turtlebot3_fake_node:/home/minh/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/minh/turtlebot3_ws/install/turtlebot3_gazebo:/home/minh/turtlebot3_ws/install/turtlebot3_description:/home/minh/turtlebot3_ws/install/turtlebot3_cartographer:/home/minh/turtlebot3_ws/install/dynamixel_sdk_examples:/home/minh/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/minh/turtlebot3_ws/install/dynamixel_sdk:/home/minh/turtlebot3_ws/install/turtlebot3_teleop:/home/minh/turtlebot3_ws/install/turtlebot3_example:/home/minh/turtlebot3_ws/install/turtlebot3_dqn:/home/minh/turtlebot3_ws/install/obstacle_control:/opt/ros/humble LD_LIBRARY_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs/lib:/home/minh/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/minh/turtlebot3_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake --build /home/minh/turtlebot3_ws/build/turtlebot3_node -- -j16 -l16

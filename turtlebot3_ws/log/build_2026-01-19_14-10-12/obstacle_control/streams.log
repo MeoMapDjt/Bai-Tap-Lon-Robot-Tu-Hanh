@@ -1,0 +1,20 @@
+[2.240s] Invoking command in '/home/minh/turtlebot3_ws/src/obstacle_control': PYTHONPATH=/home/minh/turtlebot3_ws/build/obstacle_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/minh/turtlebot3_ws/install/obstacle_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/obstacle_control build --build-base /home/minh/turtlebot3_ws/build/obstacle_control/build install --record /home/minh/turtlebot3_ws/build/obstacle_control/install.log --single-version-externally-managed install_data
+[2.596s] running egg_info
+[2.597s] writing ../../build/obstacle_control/obstacle_control.egg-info/PKG-INFO
+[2.597s] writing dependency_links to ../../build/obstacle_control/obstacle_control.egg-info/dependency_links.txt
+[2.597s] writing entry points to ../../build/obstacle_control/obstacle_control.egg-info/entry_points.txt
+[2.598s] writing requirements to ../../build/obstacle_control/obstacle_control.egg-info/requires.txt
+[2.598s] writing top-level names to ../../build/obstacle_control/obstacle_control.egg-info/top_level.txt
+[2.600s] reading manifest file '../../build/obstacle_control/obstacle_control.egg-info/SOURCES.txt'
+[2.601s] writing manifest file '../../build/obstacle_control/obstacle_control.egg-info/SOURCES.txt'
+[2.602s] running build
+[2.602s] running build_py
+[2.602s] running install
+[2.602s] running install_lib
+[2.604s] running install_data
+[2.604s] running install_egg_info
+[2.606s] removing '/home/minh/turtlebot3_ws/install/obstacle_control/lib/python3.10/site-packages/obstacle_control-0.0.0-py3.10.egg-info' (and everything under it)
+[2.607s] Copying ../../build/obstacle_control/obstacle_control.egg-info to /home/minh/turtlebot3_ws/install/obstacle_control/lib/python3.10/site-packages/obstacle_control-0.0.0-py3.10.egg-info
+[2.608s] running install_scripts
+[2.636s] writing list of installed files to '/home/minh/turtlebot3_ws/build/obstacle_control/install.log'
+[2.674s] Invoked command in '/home/minh/turtlebot3_ws/src/obstacle_control' returned '0': PYTHONPATH=/home/minh/turtlebot3_ws/build/obstacle_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/minh/turtlebot3_ws/install/obstacle_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/obstacle_control build --build-base /home/minh/turtlebot3_ws/build/obstacle_control/build install --record /home/minh/turtlebot3_ws/build/obstacle_control/install.log --single-version-externally-managed install_data

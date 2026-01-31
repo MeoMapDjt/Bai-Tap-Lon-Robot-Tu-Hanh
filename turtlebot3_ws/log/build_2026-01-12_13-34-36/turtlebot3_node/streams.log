@@ -1,0 +1,87 @@
+[0.020s] Invoking command in '/home/minh/turtlebot3_ws/build/turtlebot3_node': AMENT_PREFIX_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs:/home/minh/turtlebot3_ws/install/dynamixel_sdk:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs:/home/minh/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble LD_LIBRARY_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs/lib:/home/minh/turtlebot3_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/minh/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/minh/turtlebot3_ws/install/turtlebot3_node
+[0.098s] -- The C compiler identification is GNU 11.4.0
+[0.173s] -- The CXX compiler identification is GNU 11.4.0
+[0.189s] -- Detecting C compiler ABI info
+[0.298s] -- Detecting C compiler ABI info - done
+[0.305s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.305s] -- Detecting C compile features
+[0.306s] -- Detecting C compile features - done
+[0.309s] -- Detecting CXX compiler ABI info
+[0.403s] -- Detecting CXX compiler ABI info - done
+[0.410s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.410s] -- Detecting CXX compile features
+[0.410s] -- Detecting CXX compile features - done
+[0.413s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.582s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.663s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.733s] -- Found dynamixel_sdk: 3.8.4 (/home/minh/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/cmake)
+[0.737s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.781s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.788s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.797s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.811s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.829s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.869s] -- Found message_filters: 4.3.11 (/opt/ros/humble/share/message_filters/cmake)
+[0.918s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.921s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.037s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.073s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.124s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.135s] -- Looking for pthread.h
+[1.227s] -- Looking for pthread.h - found
+[1.227s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.320s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.321s] -- Found Threads: TRUE  
+[1.360s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.380s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.400s] -- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)
+[1.414s] -- Found tf2: 0.25.17 (/opt/ros/humble/share/tf2/cmake)
+[1.428s] -- Found tf2_ros: 0.25.17 (/opt/ros/humble/share/tf2_ros/cmake)
+[1.522s] -- Found turtlebot3_msgs: 2.4.0 (/home/minh/turtlebot3_ws/install/turtlebot3_msgs/share/turtlebot3_msgs/cmake)
+[1.612s] -- Configuring done
+[1.631s] -- Generating done
+[1.637s] -- Build files have been written to: /home/minh/turtlebot3_ws/build/turtlebot3_node
+[1.648s] Invoked command in '/home/minh/turtlebot3_ws/build/turtlebot3_node' returned '0': AMENT_PREFIX_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs:/home/minh/turtlebot3_ws/install/dynamixel_sdk:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs:/home/minh/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble LD_LIBRARY_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs/lib:/home/minh/turtlebot3_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/minh/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/minh/turtlebot3_ws/src/turtlebot3/turtlebot3_node -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/minh/turtlebot3_ws/install/turtlebot3_node
+[1.651s] Invoking command in '/home/minh/turtlebot3_ws/build/turtlebot3_node': AMENT_PREFIX_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs:/home/minh/turtlebot3_ws/install/dynamixel_sdk:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs:/home/minh/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble LD_LIBRARY_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs/lib:/home/minh/turtlebot3_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/minh/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/minh/turtlebot3_ws/build/turtlebot3_node -- -j16 -l16
+[1.735s] [ 14%] [32mBuilding CXX object CMakeFiles/turtlebot3_node_lib.dir/src/devices/motor_power.cpp.o[0m
+[1.735s] [ 14%] [32mBuilding CXX object CMakeFiles/turtlebot3_node_lib.dir/src/devices/sound.cpp.o[0m
+[1.737s] [ 35%] [32mBuilding CXX object CMakeFiles/turtlebot3_node_lib.dir/src/dynamixel_sdk_wrapper.cpp.o[0m
+[1.737s] [ 35%] [32mBuilding CXX object CMakeFiles/turtlebot3_node_lib.dir/src/diff_drive_controller.cpp.o[0m
+[1.737s] [ 35%] [32mBuilding CXX object CMakeFiles/turtlebot3_node_lib.dir/src/devices/reset.cpp.o[0m
+[1.737s] [ 64%] [32mBuilding CXX object CMakeFiles/turtlebot3_node_lib.dir/src/sensors/battery_state.cpp.o[0m
+[1.737s] [ 64%] [32mBuilding CXX object CMakeFiles/turtlebot3_node_lib.dir/src/odometry.cpp.o[0m
+[1.737s] [ 64%] [32mBuilding CXX object CMakeFiles/turtlebot3_node_lib.dir/src/sensors/imu.cpp.o[0m
+[1.737s] [ 64%] [32mBuilding CXX object CMakeFiles/turtlebot3_node_lib.dir/src/turtlebot3.cpp.o[0m
+[1.740s] [ 71%] [32mBuilding CXX object CMakeFiles/turtlebot3_node_lib.dir/src/sensors/sensor_state.cpp.o[0m
+[1.742s] [ 78%] [32mBuilding CXX object CMakeFiles/turtlebot3_node_lib.dir/src/sensors/joint_state.cpp.o[0m
+[18.081s] [ 85%] [32m[1mLinking CXX static library libturtlebot3_node_lib.a[0m
+[18.903s] [ 85%] Built target turtlebot3_node_lib
+[18.940s] [ 92%] [32mBuilding CXX object CMakeFiles/turtlebot3_ros.dir/src/node_main.cpp.o[0m
+[22.361s] [100%] [32m[1mLinking CXX executable turtlebot3_ros[0m
+[24.627s] [100%] Built target turtlebot3_ros
+[24.653s] Invoked command in '/home/minh/turtlebot3_ws/build/turtlebot3_node' returned '0': AMENT_PREFIX_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs:/home/minh/turtlebot3_ws/install/dynamixel_sdk:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs:/home/minh/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble LD_LIBRARY_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs/lib:/home/minh/turtlebot3_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/minh/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/minh/turtlebot3_ws/build/turtlebot3_node -- -j16 -l16
+[24.655s] Invoking command in '/home/minh/turtlebot3_ws/build/turtlebot3_node': AMENT_PREFIX_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs:/home/minh/turtlebot3_ws/install/dynamixel_sdk:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs:/home/minh/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble LD_LIBRARY_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs/lib:/home/minh/turtlebot3_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/minh/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/minh/turtlebot3_ws/build/turtlebot3_node
+[24.663s] -- Install configuration: ""
+[24.664s] -- Execute custom install script
+[24.664s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/param/burger.yaml
+[24.681s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/param/waffle.yaml
+[24.697s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/param/waffle_pi.yaml
+[24.712s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/lib/turtlebot3_node/turtlebot3_ros
+[24.722s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/share/ament_index/resource_index/package_run_dependencies/turtlebot3_node
+[24.740s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/share/ament_index/resource_index/parent_prefix_path/turtlebot3_node
+[24.750s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/environment/ament_prefix_path.sh
+[24.770s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/environment/ament_prefix_path.dsv
+[24.785s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/environment/path.sh
+[24.802s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/environment/path.dsv
+[24.813s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/local_setup.bash
+[24.831s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/local_setup.sh
+[24.841s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/local_setup.zsh
+[24.862s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/local_setup.dsv
+[24.880s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/package.dsv
+[24.890s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/share/ament_index/resource_index/packages/turtlebot3_node
+[24.909s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/cmake/ament_cmake_export_dependencies-extras.cmake
+[24.929s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/cmake/ament_cmake_export_include_directories-extras.cmake
+[24.942s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/cmake/turtlebot3_nodeConfig.cmake
+[24.952s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/cmake/turtlebot3_nodeConfig-version.cmake
+[24.969s] -- Symlinking: /home/minh/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/package.xml
+[24.991s] Invoked command in '/home/minh/turtlebot3_ws/build/turtlebot3_node' returned '0': AMENT_PREFIX_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs:/home/minh/turtlebot3_ws/install/dynamixel_sdk:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs:/home/minh/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble LD_LIBRARY_PATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs/lib:/home/minh/turtlebot3_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/minh/turtlebot3_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/minh/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/minh/turtlebot3_ws/build/turtlebot3_node
